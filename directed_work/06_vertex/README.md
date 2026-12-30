@@ -557,10 +557,3 @@ Now that we have our environment set up, you need to:
    - Your component code (`src/` directory)
 
 You have until 16/03/2026 23:59 to submit your work on **Gradescope**.
-
-
-
-
-
-
-
