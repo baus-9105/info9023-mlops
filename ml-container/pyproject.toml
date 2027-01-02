@@ -1,0 +1,19 @@
+[project]
+name = "ml-container"
+version = "0.1.0"
+description = "A simple machine learning workflow"
+readme = "README.md"
+authors = [
+    { name = "baus-9105", email = "ndbau9105@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "numpy>=2.6.0",
+    "scikit-learn>=1.10.0",
+]
+
+[project.scripts]
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
